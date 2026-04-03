@@ -73,6 +73,17 @@ Para fortalecer a comunicação de marca e vendas, veja os materiais em [`docs/m
 
 ---
 
+
+## Prontidão de atendimento (perguntas + anexos)
+
+Aurexon já possui um fluxo operacional para atender solicitações de perguntas e entregar soluções com anexos de forma padronizada.
+
+- [Operação de atendimento e entrega](docs/operations/atendimento-e-entrega.md)
+- [Template de solicitação de perguntas](docs/templates/solicitacao-perguntas.md)
+- [Template de pacote de entrega](docs/templates/pacote-entrega.md)
+
+---
+
 ## Status do projeto
 
 Aurexon está em desenvolvimento ativo e expansão de presença comercial.
