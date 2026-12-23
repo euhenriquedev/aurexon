@@ -1,6 +1,6 @@
 # Aurexon — Automação do Líder de Qualidade + Combate ao RDA
 
-## As 5 tarefas que mais comem o tempo do líder
+## As tarefas que mais comem o tempo do líder
 1. Abrir Post-it de defeito repetitivo (mais de 3 casos)
 2. Reatividade em grupo corporativo (cobrança, resposta, evidência)
 3. Análise de defeito (causa, contenção, ação corretiva)
