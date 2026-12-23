@@ -1,75 +1,79 @@
+<div align="center">
+
 # Aurexon
 
-<p align="center">
-  <img src="assets/brand-motion.svg" alt="Aurexon animated brand banner" width="100%" />
-</p>
+### AI for Vehicle Quality
 
-Aurexon is an engineering-focused technology company that designs and delivers high-performance software, intelligent automation, and applied AI solutions.
+**Intelligent inspection, traceability and quality analytics
+for automotive manufacturing and its supply chain.**
 
-Our objective is simple: improve operational efficiency, reduce costs, and create measurable business outcomes through reliable, scalable systems.
+[![Status](https://img.shields.io/badge/Status-Active%20Development-000000?style=flat-square)](https://github.com/euhenriquedev/aurexon)
+[![Focus](https://img.shields.io/badge/Focus-Vehicle%20Quality%20AI-000000?style=flat-square)](docs/product/aurexon-quality-ai.md)
+[![Founder](https://img.shields.io/badge/Founder-Henrique%20Oliveira-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/euhenriquedev)
 
----
-
-## Company Profile
-
-Aurexon partners with organizations that need robust digital platforms, resilient backend services, and automation initiatives that can scale with business growth.
-
-We combine strong software engineering practices with pragmatic AI adoption to accelerate delivery, improve system reliability, and increase operational leverage.
+</div>
 
 ---
 
-## Mission
+## What Aurexon Builds
 
-To build efficient and scalable technology solutions that transform operations, reduce costs, and unlock sustainable performance gains.
+**Aurexon Quality AI** supports vehicle quality operations with computer
+vision, guided defect registration, VIN-level traceability and real-time
+quality analytics — designed for automotive plants and the supplier
+ecosystem around them, starting with the industrial pole of Goiana,
+Pernambuco, Brazil.
 
-## Vision
-
-To become a globally recognized leader in automation and applied artificial intelligence, enabling organizations to achieve operational excellence through technology.
-
----
-
-## Value Proposition
-
-- **Performance-first engineering:** Architectures and implementations optimized for speed, reliability, and maintainability.
-- **Automation-driven execution:** Reduction of repetitive workflows, bottlenecks, and manual operational risk.
-- **Business-aligned AI adoption:** Intelligent systems designed around concrete operational and financial outcomes.
-- **Scalable foundations:** Technology stacks prepared for growth, integration, and long-term sustainability.
+Quality on an assembly line still depends on human visual inspection, paper
+checklists and scattered records. Aurexon turns that into structured,
+measurable data — and defects into decisions before they become rework,
+escapes or warranty cost.
 
 ---
 
-## Core Capabilities
+## Product Modules
 
-- Artificial Intelligence
-- Intelligent Automation Systems
-- Backend and Distributed Systems Engineering
-- Performance and Scalability Optimization
-- Cost Reduction and Operational Efficiency
-- Data Analysis and Infrastructure
+| Module | What it does |
+| --- | --- |
+| **Visual Inspection Assist** | Camera + vision model flags surface, assembly and missing-component defects; the inspector confirms |
+| **Guided Defect Registry** | Photo, VIN, station, shift and standardized defect taxonomy in seconds |
+| **VIN Traceability** | Complete history per vehicle: defects, rework, releases, owners |
+| **SPC & Quality Analytics** | DPU, FTT, defect Pareto, control charts and process-drift alerts |
+| **Quality Copilot** | AI answers over authorized standards and past nonconformities, assisting root-cause and 8D |
+| **Supplier Quality** | Nonconformity and action-plan workflow across the supply chain |
 
----
-
-## Operating Principles
-
-- **Technical excellence:** High standards for architecture, code quality, testing, and delivery.
-- **Business alignment:** Technology decisions linked to measurable organizational value.
-- **Sustainable execution:** Solutions designed for long-term operation, not short-term fixes.
-- **Continuous improvement:** Iterative delivery supported by observability and ongoing optimization.
+Full product blueprint: [`docs/product/aurexon-quality-ai.md`](docs/product/aurexon-quality-ai.md)
 
 ---
 
-## Project Status
+## Outcomes We Measure
 
-Aurexon is in active development.
+- **FTT** — First Time Through
+- **DPU** — Defects Per Unit
+- Rework hours per vehicle
+- Escape rate to the customer
+- Audit and nonconformity closure time
+- Cost of poor quality: scrap, rework and warranty
+
+---
+
+## How We Engage
+
+1. **Paid pilot (60–90 days)** — one station or process, baseline KPI
+   measured before, result measured after.
+2. **Deployment** — per plant/station, with inspector training and
+   human-in-the-loop by design.
+3. **Expansion** — additional modules and stations as results compound.
+
+AI assists, records and alerts. Final quality decisions remain human.
 
 ---
 
 ## Leadership
 
-**Henrique Oliveira**  
-Founder and Software Engineer
-
----
+**Henrique Oliveira** — Founder and Software Engineer
+Apple ecosystem specialist (Swift · SwiftUI · iOS · macOS), building
+automation and applied AI systems for real operations.
 
 ## License
 
-This project is licensed under the MIT License. See [`LICENSE`](LICENSE) for details.
+MIT — see [`LICENSE`](LICENSE).
