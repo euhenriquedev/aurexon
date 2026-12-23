@@ -3,7 +3,7 @@
 ## As 5 tarefas que mais comem o tempo do líder
 1. Abrir Post-it de defeito repetitivo (mais de 3 casos)
 2. Reatividade em grupo corporativo (cobrança, resposta, evidência)
-3. SWK — standard work / auditoria de posto
+3. SWK — mapa operacional do colaborador (saturação e balanceamento)
 4. Análise de defeito (causa, contenção, ação corretiva)
 5. Combate ao RDA — riscado, descascado e amassado em carrocerias
 
@@ -22,11 +22,19 @@
 - Sem resposta no prazo: alerta e escalonamento automáticos.
 - Resumo de turno gerado sozinho: abertos, fechados, vencendo, recorrentes.
 
-## 3. SWK digital
-- Checklist de standard work no celular, com foto obrigatória nos itens
-  críticos e registro de desvio na hora.
-- Desvio repetido gera Post-it e entra no Pareto do posto.
-- Histórico por posto/operador/turno para auditoria sem papel.
+## 3. SWK — mapa operacional do colaborador
+O SWK é o mapa operacional do colaborador: mostra as atividades rotineiras
+do posto, o tempo de cada uma e a saturação do operador em relação ao takt.
+Serve para corrigir saturação excessiva ou avaliar se cabe implementar mais
+uma atividade rotineira no posto.
+- Mapa digital do posto: atividades, tempos, sequência e deslocamento.
+- Saturação calculada automaticamente (tempo ocupado / takt), com alerta
+  quando o posto passa do limite seguro.
+- Simulador: "se eu adicionar esta atividade, qual fica a saturação?" —
+  resposta antes de mudar a linha, não depois do problema.
+- Balanceamento assistido: sugestão de mover atividade entre postos
+  vizinhos para igualar saturação sem estourar nenhum.
+- Histórico de versões do mapa: quem mudou, quando e por quê.
 
 ## 4. Análise de defeito assistida
 - Linha do tempo do defeito: quando começou, onde, em quais modelos/turnos.
